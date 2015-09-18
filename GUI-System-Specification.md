@@ -1,1 +1,3 @@
 ## Still working on this...
+
+See the gui-software project for more information
