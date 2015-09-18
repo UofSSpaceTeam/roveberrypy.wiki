@@ -1,2 +1,5 @@
 ## Picking a GUI Toolkit
-Umm... :D
+
+To be deleted.
+
+See the gui-software page for more information!
