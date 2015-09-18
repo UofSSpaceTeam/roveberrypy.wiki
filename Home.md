@@ -11,7 +11,7 @@ At ERC we unveiled a new Python2-based software module that offers multiprocessi
 However, Python2 is starting to get pretty dated and the team may want to consider upgrading all of our code to Python3! It could be a lot of work but possibly a worthy way to move forward. Please see the wiki page on Rover Software for more information.
 
 ### GUI
-The team has worked with various GUI toolkits in the past, all with varying levels of success. Please see the wiki page on GUI for more information.
+The team has worked with various GUI toolkits in the past, all with varying levels of success. Please see the gui-software page for more information!
 
 ### Trello
 Trello is a new online tool that we are trying for project management. If you are not on it yet, please contact vpeng@usst.ca. Thanks!
