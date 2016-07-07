@@ -13,5 +13,5 @@ However, Python2 is starting to get pretty dated and the team may want to consid
 ### GUI
 The team has worked with various GUI toolkits in the past, all with varying levels of success. Please see the gui-software page for more information!
 
-### Trello
-Trello is a new online tool that we are trying for project management. If you are not on it yet, please contact vpeng@usst.ca. Thanks!
+### Collaboration
+Please use GitHub issues to mark progress on the feature you are working on! The team communicates with Slack. If you aren't on it email vpeng@usst.ca or pres@usst.ca!
