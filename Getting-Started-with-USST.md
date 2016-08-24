@@ -1,5 +1,5 @@
 # About
-Here you should eventually find the information you need about what tools and libraries we have used in the rover project and everything you need to contribute.
+Here you should eventually find the information you need about what tools and libraries we have used in the rover project and everything you need to contribute. If you haven't already, checkout [usst-docs](https://github.com/UofSSpaceDesignTeam/usst-docs/wiki/Getting-Started-with-USST) if you're new to the team.
 
 ## Getting set up for development
 
