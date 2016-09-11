@@ -1,7 +1,7 @@
 # USST git work flow
 This wiki page explains our work flow for contributing to the rover project.
 I will assume that you already know how to use git. If you don't, please checkout
-our tutorial on git (coming soon...).
+our [tutorial on git](https://github.com/UofSSpaceDesignTeam/usst-docs/wiki/Git-tutorial).
 Pick a convenient place on your local machine to work from and clone the rover-software repository.
 
 ## 1. Create an issue if necessary
