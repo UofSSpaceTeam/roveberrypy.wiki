@@ -24,11 +24,7 @@ Make the necessary changes in your new branch. Add the changes and commit them
 as you go. Unless the issue only needs one change, make multiple commits as you go.
 If you forget to add a file, or want to change the commit message, use `git
 commit --ammend` instead of creating another commit.
-One cool trick to keep in mind for commit messages is that you can refference
-Github issues from a commit message. In your commit message include something
-along the lines of "Fixes #11", "Closes #11", or "Resolves #11". When this
-commit gets merged into the master branch, the issue number that you refferenced
-will automatically be closed.
+
 
 ## 5. Push your branch to Github
 Once your changes are complete, push our branch to Github:
@@ -40,7 +36,14 @@ to create a pull request for the branch you just pushed. If there isn't you can
 go to the branches page on the code tab and click the "New pull request" next to
 your branch. Make sure that your pull request is for merging into the **dev**
 branch, not **master**. Add any comments you think people should know about,
-such as potential issues with merging your changes. A senior member of the team
+such as potential issues with merging your changes.
+One cool trick to keep in mind for commit messages and pull requests is that you can reference
+Github issues from a commit message. In your commit message includes something
+along the lines of "Fixes #11", "Closes #11", or "Resolves #11". When this
+commit gets merged into the master branch, the issue number that you referenced
+will automatically be closed.
+
+A senior member of the team
 will merge your pull request, or ask you to make some changes before merging. At
 this point, on the Zenhub board, move the issue you were working on to the
 "Review/QA" column. If you need to make changes, just continue woking from your branch on your local
